@@ -429,6 +429,8 @@ Cada decisión, con su porqué y las alternativas descartadas, está en **[DECIS
 ./mvnw test
 ```
 
+También corren en GitHub Actions en cada push y pull request.
+
 **74 pruebas**, ninguna llama a la API real de Groq: los mocks hacen que sean rápidas, gratis y deterministas.
 
 | Prueba mínima del enunciado | Dónde |
@@ -458,3 +460,5 @@ Documentos del proceso: [CONTEXT.md](CONTEXT.md) (reglas de arquitectura del pro
 ## Autor
 
 **Dylan Rivera** · [github.com/dylanalexi5](https://github.com/dylanalexi5)
+
+Licencia [MIT](LICENSE).
