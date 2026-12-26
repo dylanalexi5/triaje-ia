@@ -1,5 +1,7 @@
 # Triaje IA · Gestión inteligente de tickets de soporte
 
+[![tests](https://github.com/dylanalexi5/triaje-ia/actions/workflows/tests.yml/badge.svg)](https://github.com/dylanalexi5/triaje-ia/actions/workflows/tests.yml)
+
 API REST en Spring Boot para registrar y gestionar las solicitudes de soporte técnico de los empleados de una empresa. Cada ticket nuevo se **clasifica automáticamente con un modelo de lenguaje**: categoría, prioridad, un resumen corto y etiquetas.
 
 Si el proveedor de IA falla (no hay API key, se cae o responde algo inválido), el ticket **igual se crea**, clasificado por un analizador de reglas, y queda marcado con `origenAnalisis: "REGLAS"` para que se sepa quién lo clasificó.
